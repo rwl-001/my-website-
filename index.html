@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DIET PLANNER - Your ultimate guide to personalized nutrition, BMI calculation, and healthy eating habits.">
+    <meta name="keywords" content="diet plan, nutrition, healthy eating, BMI calculator, fitness, weight loss">
+    <title>DIET PLANNER | Fresh Personalized Nutrition</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="header">
+        <nav class="container">
+            <div class="logo">
+                <i data-lucide="apple"></i>
+                <span>DIET PLANNER</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#calculator">BMI Calculator</a></li>
+                <li><a href="#plans">Diet Plans</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-secondary">Sign In</button>
+                <button class="btn btn-primary">Join Now</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="badge">Live Healthy, Eat Smart</span>
+                    <h1>Transform Your Body With a <span>Personalized</span> Diet</h1>
+                    <p>Unlock your full potential with nutrition plans specifically tailored to your needs, lifestyle, and goals. Start your journey today.</p>
+                    <div class="hero-btns">
+                        <a href="#calculator" class="btn btn-primary btn-lg">Calculate BMI</a>
+                        <a href="#plans" class="btn btn-outline btn-lg">Browse Plans</a>
+                    </div>
+                    <div class="stats-row">
+                        <div class="stat">
+                            <strong>15k+</strong>
+                            <span>Happy Clients</span>
+                        </div>
+                        <div class="stat">
+                            <strong>120+</strong>
+                            <span>Recipes</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <img src="assets/hero_diet_image_1772818080893.png" alt="Healthy balanced meal bowl">
+                        <div class="floating-badge top-right">
+                            <i data-lucide="heart" class="icon-red"></i>
+                            <span>100% Organic</span>
+                        </div>
+                        <div class="floating-badge bottom-left">
+                            <i data-lucide="zap" class="icon-orange"></i>
+                            <span>Burn Fat Fast</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-bg-shapes">
+                <div class="shape circle-1"></div>
+                <div class="shape circle-2"></div>
+            </div>
+        </section>
+
+        <!-- BMI Calculator -->
+        <section id="calculator" class="calculator">
+            <div class="container">
+                <div class="section-title">
+                    <span class="badge">BMI Calculator</span>
+                    <h2>Check Your <span>Current</span> Status</h2>
+                    <p>Our intelligent tool calculates your BMI and provides instant health recommendations.</p>
+                </div>
+                <div class="calculator-grid">
+                    <div class="calculator-card glass">
+                        <div class="calc-inputs">
+                            <div class="input-group">
+                                <label for="weight">Weight (kg)</label>
+                                <input type="number" id="weight" placeholder="e.g. 70">
+                            </div>
+                            <div class="input-group">
+                                <label for="height">Height (cm)</label>
+                                <input type="number" id="height" placeholder="e.g. 175">
+                            </div>
+                            <button id="calc-btn" class="btn btn-primary w-full">Calculate BMI</button>
+                        </div>
+                    </div>
+                    <div class="result-card glass" id="bmi-result">
+                        <div class="result-placeholder">
+                            <i data-lucide="activity"></i>
+                            <p>Enter your details to see the score</p>
+                        </div>
+                        <div class="result-content hidden">
+                            <h3 id="bmi-value">00.0</h3>
+                            <p id="bmi-status">Weight Status</p>
+                            <div class="bmi-range">
+                                <div class="range-bar">
+                                    <div class="range-pointer" id="range-pointer"></div>
+                                </div>
+                                <div class="range-labels">
+                                    <span>Under</span>
+                                    <span>Normal</span>
+                                    <span>Over</span>
+                                    <span>Obese</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Diet Plans -->
+        <section id="plans" class="plans">
+            <div class="container">
+                <div class="section-title">
+                    <span class="badge">Explore Plans</span>
+                    <h2>Choose Your <span>Perfect</span> Match</h2>
+                    <p>Whether you're looking to lose weight or build muscle, we have the right plan for you.</p>
+                </div>
+                <div class="plans-grid">
+                    <!-- Keto Plan -->
+                    <div class="plan-card glass-card">
+                        <div class="plan-img">
+                            <img src="assets/keto_plan_image_1772818243558.png" alt="Keto Diet Plan Image">
+                        </div>
+                        <div class="plan-content">
+                            <h3>Keto Power</h3>
+                            <p>High healthy fats, low carb. Ideal for fat burning and sustained energy.</p>
+                            <ul>
+                                <li><i data-lucide="check-circle" class="icon-green"></i> 70% Healthy Fats</li>
+                                <li><i data-lucide="check-circle" class="icon-green"></i> Rapid Fat Loss</li>
+                            </ul>
+                            <button class="btn btn-outline w-full">Learn More</button>
+                        </div>
+                    </div>
+                    <!-- Vegan Plan -->
+                    <div class="plan-card glass-card featured">
+                        <div class="plan-img">
+                            <img src="assets/vegan_plan_image_1772818298486.png" alt="Vegan Diet Plan Image">
+                        </div>
+                        <div class="plan-content">
+                            <h3>Plant-Based Vitality</h3>
+                            <p>100% plant protein. Best for detoxification and heart health.</p>
+                            <ul>
+                                <li><i data-lucide="check-circle" class="icon-green"></i> Fiber Rich</li>
+                                <li><i data-lucide="check-circle" class="icon-green"></i> Sustainable Eating</li>
+                            </ul>
+                            <button class="btn btn-primary w-full">Select Plan</button>
+                        </div>
+                    </div>
+                    <!-- Balanced Plan -->
+                    <div class="plan-card glass-card">
+                        <div class="plan-img">
+                            <img src="assets/balanced_plan_image_1772818474998.png" alt="Balanced Diet Plan Image">
+                        </div>
+                        <div class="plan-content">
+                            <h3>Balanced Life</h3>
+                            <p>A mix of all nutrients. Perfect for maintainance and general health.</p>
+                            <ul>
+                                <li><i data-lucide="check-circle" class="icon-green"></i> All-round Nutrition</li>
+                                <li><i data-lucide="check-circle" class="icon-green"></i> Flexible Options</li>
+                            </ul>
+                            <button class="btn btn-outline w-full">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <div class="logo">
+                        <i data-lucide="apple"></i>
+                        <span>DIET PLANNER</span>
+                    </div>
+                    <p>Empowering people to live healthier lives through smart nutrition and personalized guidance.</p>
+                    <div class="socials">
+                        <a href="#"><i data-lucide="instagram"></i></a>
+                        <a href="#"><i data-lucide="twitter"></i></a>
+                        <a href="#"><i data-lucide="facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Overview</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe for free diet tips and updates.</p>
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit" class="btn btn-primary"><i data-lucide="send"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DIET PLANNER. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
